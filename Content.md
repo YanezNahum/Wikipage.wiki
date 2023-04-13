@@ -1,3 +1,3 @@
-Welcome to the content
+Welcome to my article about artificial intelligence
 
 
